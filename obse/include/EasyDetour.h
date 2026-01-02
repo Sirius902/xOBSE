@@ -5,7 +5,7 @@
 #endif
 
 #define WIN32_LEAN_AND_MEN
-#include <Windows.h>
+#include <windows.h>
 #include <inttypes.h>
 #include <intrin.h>
 #include <map>

@@ -2,7 +2,7 @@
 
 #include "ITypes.h"
 #include "ISingleton.h"
-#include <Windows.h>
+#include <windows.h>
 
 /**
  *	Wrapper class for a standard Windows console

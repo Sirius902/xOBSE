@@ -22,4 +22,4 @@
 #include "IDebugLog.h"
 #include "ISingleton.h"
 #include <winsock2.h>
-#include <Windows.h>
+#include <windows.h>
