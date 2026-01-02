@@ -21,7 +21,7 @@
 #include "Hooks_SaveLoad.h"
 #include "GameActorValues.h"
 #include "ThreadLocal.h"
-#include <obse\Settings.h>
+#include <obse/Settings.h>
 
 static void HandleMainLoopHook(void);
 

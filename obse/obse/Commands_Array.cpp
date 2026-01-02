@@ -756,7 +756,7 @@ static bool Cmd_ar_Range_Execute(COMMAND_ARGS)
 }
 
 #else
-#include "obse_editor\EditorAPI.h"
+#include "obse_editor/EditorAPI.h"
 #endif
 
 CommandInfo kCommandInfo_ar_Construct =

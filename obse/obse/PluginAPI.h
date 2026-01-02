@@ -1,6 +1,6 @@
 #pragma once
 
-#include "obse\CommandTable.h"
+#include "obse/CommandTable.h"
 #include "Tasks.h"
 #ifdef OBLIVION
 #include "EventManager.h"
@@ -317,8 +317,8 @@ struct OBSEArrayElement;
  */
 #ifndef PLUGIN_API_NO_ARRAYS
 
-#include "obse\Utilities.h"
-#include "obse\GameAPI.h"
+#include "obse/Utilities.h"
+#include "obse/GameAPI.h"
 
 struct OBSEArrayVarInterface
 {

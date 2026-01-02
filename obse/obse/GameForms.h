@@ -1,10 +1,10 @@
 #pragma once
 
 #if OBLIVION
-#include "obse\GameAPI.h"
+#include "obse/GameAPI.h"
 
 #else
-#include "obse_editor\EditorAPI.h"
+#include "obse_editor/EditorAPI.h"
 #endif
 
 #include "obse/GameActorValues.h"

@@ -17,7 +17,7 @@
 #include <winternl.h>
 #include <shellapi.h>
 
-#include "Detours\detours.h"
+#include "Detours/detours.h"
 IDebugLog	gLog("obse.log");
 
 std::string SteamExePath;

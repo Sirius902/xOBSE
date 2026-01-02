@@ -2,7 +2,7 @@
 #include "obse/GameAPI.h"
 #include "obse/GameObjects.h"
 #include "obse/Script.h"
-#include <obse\Settings.h>
+#include <obse/Settings.h>
 
 typedef ExtraContainerChanges* (* _GetOrCreateExtraContainerChanges)(TESObjectREFR* refr);
 _GetOrCreateExtraContainerChanges GetOrCreateExtraContainerChanges = (_GetOrCreateExtraContainerChanges)0x00485E00;

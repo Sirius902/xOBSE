@@ -3,7 +3,7 @@
 #if OBLIVION
 #include "GameAPI.h"
 #else
-#include "obse_editor\EditorAPI.h"
+#include "obse_editor/EditorAPI.h"
 #endif
 
 Archive** const g_archiveWhichProvidedLastFile = (Archive**) 0x00B338E4;

@@ -5,8 +5,8 @@
 // some class fields are only present in editor or only at run-time
 // easier/cleaner to redefine them here than to muddy up the run-time defs with a bunch of #if's
 
-#include "obse\GameTypes.h"
-#include "obse\GameBSExtraData.h"
+#include "obse/GameTypes.h"
+#include "obse/GameBSExtraData.h"
 
 class Script;
 class TESObjectCELL;

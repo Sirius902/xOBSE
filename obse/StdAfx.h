@@ -80,10 +80,10 @@
 #include <d3d9types.h>
 
 // xSE Common
-#include "common\ITypes.h"
-#include "common\IErrors.h"
-#include "common\IDynamicCreate.h"
-#include "common\ISingleton.h"
-#include "common\IDirectoryIterator.h"
-#include "common\IFileStream.h"
-#include "common\IDebugLog.h"
+#include "common/ITypes.h"
+#include "common/IErrors.h"
+#include "common/IDynamicCreate.h"
+#include "common/ISingleton.h"
+#include "common/IDirectoryIterator.h"
+#include "common/IFileStream.h"
+#include "common/IDebugLog.h"
