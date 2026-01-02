@@ -21,26 +21,28 @@ pub fn build(b: *std.Build) void {
 
     lib.root_module.addIncludePath(b.path("obse"));
 
-    const flags = [_][]const u8{
+    const c_flags = [_][]const u8{
         "-DWIN32",
         "-DNDEBUG",
         "-D_WINDOWS",
         "-D_USRDLL",
         "-DOBLIVION_VERSION=0x010201A0",
         "-DOBLIVION",
+        "-include",
+        "obse/obse_common/obse_prefix.h",
     };
 
     lib.root_module.addCSourceFiles(.{
         .root = b.path("obse_plugin_example"),
         .files = &.{"dllmain.c"},
-        .flags = &flags,
+        .flags = &c_flags,
         .language = .c,
     });
 
     lib.root_module.addCSourceFiles(.{
         .root = b.path("obse_plugin_example"),
         .files = &.{"main.cpp"},
-        .flags = &flags,
+        .flags = &c_flags,
         .language = .cpp,
     });
 
