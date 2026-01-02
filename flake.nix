@@ -18,7 +18,7 @@
       perSystem = {pkgs, ...}: {
         formatter = pkgs.alejandra;
 
-        devShells.default = pkgs.mkShell {
+        devShells.default = pkgs.mkShellNoCC {
           packages = [
             pkgs.zig
             pkgs.zls
