@@ -13,7 +13,9 @@
 #define DPSAPI_VERSION	1
 #define DIRECTINPUT_VERSION 0x800
 
+#ifndef _WIN32_WINNT
 #define _WIN32_WINNT 0x603
+#endif
 //#define _CRT_NO_VA_START_VALIDATION
 // WIN32
 
@@ -24,15 +26,14 @@
 #include <winsock2.h>
 #include <windows.h>
 #include <windowsx.h>
-#include <atltypes.h>
 #include <commctrl.h>
 #include <richedit.h>
 #include <shlobj.h>
-#include <Rpc.h>
-#include <Dbghelp.h>
+#include <rpc.h>
+#include <dbghelp.h>
 #include <uxtheme.h>
-#include <Objbase.h>
-#include <Psapi.h>
+#include <objbase.h>
+#include <psapi.h>
 
 // CRT
 #include <time.h>
@@ -73,7 +74,7 @@
 #include <limits>
 
 // RPC
-#include <Rpc.h>
+#include <rpc.h>
 
 // DIRECTX
 #include <d3d9.h>

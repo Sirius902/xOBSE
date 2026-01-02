@@ -19,6 +19,7 @@ pub fn build(b: *std.Build) void {
         .linkage = .dynamic,
     });
 
+    lib.root_module.addIncludePath(b.path("."));
     lib.root_module.addIncludePath(b.path("obse"));
 
     const c_flags = [_][]const u8{
@@ -28,8 +29,14 @@ pub fn build(b: *std.Build) void {
         "-D_USRDLL",
         "-DOBLIVION_VERSION=0x010201A0",
         "-DOBLIVION",
+    };
+
+    const cxx_flags = c_flags ++ [_][]const u8{
+        "-std=c++20",
         "-include",
         "obse/obse_common/obse_prefix.h",
+        "-include",
+        "obse/StdAfx.h",
     };
 
     lib.root_module.addCSourceFiles(.{
@@ -42,7 +49,7 @@ pub fn build(b: *std.Build) void {
     lib.root_module.addCSourceFiles(.{
         .root = b.path("obse_plugin_example"),
         .files = &.{"main.cpp"},
-        .flags = &c_flags,
+        .flags = &cxx_flags,
         .language = .cpp,
     });
 
