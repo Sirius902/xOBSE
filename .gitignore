@@ -20,7 +20,9 @@
 /obse_plugin_example/Debug
 /.vs
 /obse_plugin_example/.vs/obse_plugin_example
-/.cache
 /.direnv
+/result
+/result-*
+/.cache
 /.zig-cache
 /zig-out
