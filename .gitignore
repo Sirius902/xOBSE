@@ -22,3 +22,5 @@
 /obse_plugin_example/.vs/obse_plugin_example
 /.cache
 /.direnv
+/.zig-cache
+/zig-out
